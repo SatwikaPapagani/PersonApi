@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\2026\\CHATGPT\\PersonApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7C44F95E-1D7B-4AFA-8CBF-4D46D66F5A74}|PersonApi\\PersonApi.csproj|e:\\2026\\chatgpt\\personapi\\personapi\\controllers\\personcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C44F95E-1D7B-4AFA-8CBF-4D46D66F5A74}|PersonApi\\PersonApi.csproj|solutionrelative:personapi\\controllers\\personcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C44F95E-1D7B-4AFA-8CBF-4D46D66F5A74}|PersonApi\\PersonApi.csproj|e:\\2026\\chatgpt\\personapi\\personapi\\experienceresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C44F95E-1D7B-4AFA-8CBF-4D46D66F5A74}|PersonApi\\PersonApi.csproj|solutionrelative:personapi\\experienceresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C44F95E-1D7B-4AFA-8CBF-4D46D66F5A74}|PersonApi\\PersonApi.csproj|e:\\2026\\chatgpt\\personapi\\personapi\\experienceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C44F95E-1D7B-4AFA-8CBF-4D46D66F5A74}|PersonApi\\PersonApi.csproj|solutionrelative:personapi\\experienceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C44F95E-1D7B-4AFA-8CBF-4D46D66F5A74}|PersonApi\\PersonApi.csproj|e:\\2026\\chatgpt\\personapi\\personapi\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C44F95E-1D7B-4AFA-8CBF-4D46D66F5A74}|PersonApi\\PersonApi.csproj|solutionrelative:personapi\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C44F95E-1D7B-4AFA-8CBF-4D46D66F5A74}|PersonApi\\PersonApi.csproj|e:\\2026\\chatgpt\\personapi\\personapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C44F95E-1D7B-4AFA-8CBF-4D46D66F5A74}|PersonApi\\PersonApi.csproj|solutionrelative:personapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C44F95E-1D7B-4AFA-8CBF-4D46D66F5A74}|PersonApi\\PersonApi.csproj|e:\\2026\\chatgpt\\personapi\\personapi\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C44F95E-1D7B-4AFA-8CBF-4D46D66F5A74}|PersonApi\\PersonApi.csproj|solutionrelative:personapi\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C44F95E-1D7B-4AFA-8CBF-4D46D66F5A74}|PersonApi\\PersonApi.csproj|e:\\2026\\chatgpt\\personapi\\personapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C44F95E-1D7B-4AFA-8CBF-4D46D66F5A74}|PersonApi\\PersonApi.csproj|solutionrelative:personapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ExperienceResponse.cs",
+              "DocumentMoniker": "E:\\2026\\CHATGPT\\PersonApi\\PersonApi\\ExperienceResponse.cs",
+              "RelativeDocumentMoniker": "PersonApi\\ExperienceResponse.cs",
+              "ToolTip": "E:\\2026\\CHATGPT\\PersonApi\\PersonApi\\ExperienceResponse.cs",
+              "RelativeToolTip": "PersonApi\\ExperienceResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T09:41:03.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ExperienceService.cs",
+              "DocumentMoniker": "E:\\2026\\CHATGPT\\PersonApi\\PersonApi\\ExperienceService.cs",
+              "RelativeDocumentMoniker": "PersonApi\\ExperienceService.cs",
+              "ToolTip": "E:\\2026\\CHATGPT\\PersonApi\\PersonApi\\ExperienceService.cs",
+              "RelativeToolTip": "PersonApi\\ExperienceService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T19:32:20.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Person.cs",
+              "DocumentMoniker": "E:\\2026\\CHATGPT\\PersonApi\\PersonApi\\Person.cs",
+              "RelativeDocumentMoniker": "PersonApi\\Person.cs",
+              "ToolTip": "E:\\2026\\CHATGPT\\PersonApi\\PersonApi\\Person.cs",
+              "RelativeToolTip": "PersonApi\\Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T19:29:58.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PersonController.cs",
+              "DocumentMoniker": "E:\\2026\\CHATGPT\\PersonApi\\PersonApi\\Controllers\\PersonController.cs",
+              "RelativeDocumentMoniker": "PersonApi\\Controllers\\PersonController.cs",
+              "ToolTip": "E:\\2026\\CHATGPT\\PersonApi\\PersonApi\\Controllers\\PersonController.cs",
+              "RelativeToolTip": "PersonApi\\Controllers\\PersonController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T19:18:33.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "E:\\2026\\CHATGPT\\PersonApi\\PersonApi\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "PersonApi\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "E:\\2026\\CHATGPT\\PersonApi\\PersonApi\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "PersonApi\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T19:11:31.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "E:\\2026\\CHATGPT\\PersonApi\\PersonApi\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "PersonApi\\WeatherForecast.cs",
+              "ToolTip": "E:\\2026\\CHATGPT\\PersonApi\\PersonApi\\WeatherForecast.cs",
+              "RelativeToolTip": "PersonApi\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T19:06:57.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\2026\\CHATGPT\\PersonApi\\PersonApi\\Program.cs",
+              "RelativeDocumentMoniker": "PersonApi\\Program.cs",
+              "ToolTip": "E:\\2026\\CHATGPT\\PersonApi\\PersonApi\\Program.cs",
+              "RelativeToolTip": "PersonApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T19:04:46.967Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
